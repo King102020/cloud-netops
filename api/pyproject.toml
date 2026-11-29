@@ -20,7 +20,7 @@ dev = [
   "httpx==0.28.1",
   "mypy==2.4.1",
   "ruff==0.17.6",
-  "boto3-stubs[dynamodb]==1.44.9",
+  "boto3-stubs[dynamodb]==1.44.12",
   "moto[dynamodb]==5.2.5",
   "pip-audit==2.10.1",
 ]
