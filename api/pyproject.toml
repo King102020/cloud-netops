@@ -10,7 +10,7 @@ dependencies = [
   "pydantic==2.14.4",
   "pydantic-settings==2.16.3",
   "PyJWT==2.15.1",
-  "boto3==1.44.9",
+  "boto3==1.44.12",
 ]
 
 [project.optional-dependencies]
